@@ -838,55 +838,55 @@ http = [
 
 [[package]]
 name = "genblaze"
-version = "0.4.4"
+version = "0.4.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "genblaze-core" },
     { name = "genblaze-s3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1c/65/697047ec7bef920b835e7595cbb4964bdbcf852e316171a660df131ee0e5/genblaze-0.4.4.tar.gz", hash = "sha256:69dc93bce22e538f3b567c6b6aba8d7e043427108e88b1f152fd2d5a3cba74e7", size = 5166, upload-time = "2026-07-22T15:24:20.822Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/03/62/25dc9d30d2ed329aaf19b693e1c5d7474ad97955f739a788eaa67dbc1630/genblaze-0.4.5.tar.gz", hash = "sha256:6d6b201ab56d2eb5e6aae188bc99b3d025f6029bbfbc0a7cd828a80246bab1fb", size = 6537, upload-time = "2026-07-28T20:51:48.085Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/53/bfc64b23d82b7af3c99a952f8b60379e159efd2b17aae7b83b8c70d92a2a/genblaze-0.4.4-py3-none-any.whl", hash = "sha256:ce0ebac1f9a7462b172b6885915afe57e447bd8e2f561dc5942aa3728f9bb6ad", size = 4061, upload-time = "2026-07-22T15:24:19.573Z" },
+    { url = "https://files.pythonhosted.org/packages/96/be/d152a01b26a7809a28b0d3f81c1edeca2e29069dc8a5de665c576aaaf9a5/genblaze-0.4.5-py3-none-any.whl", hash = "sha256:466c7e1865198d97e91a082ef04fe64e6692600c0a3ea55944a3b9be6cd92c2c", size = 4408, upload-time = "2026-07-28T20:51:46.97Z" },
 ]
 
 [[package]]
 name = "genblaze-core"
-version = "0.3.7"
+version = "0.3.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pillow" },
     { name = "pydantic" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/dd/59/521060f079c97af4b7f9912403e2f32854d4dd4525e1195a0dc8a1f2a51a/genblaze_core-0.3.7.tar.gz", hash = "sha256:c578324d6c5acaceb47b9b056c5804cf11c8f7d2d58d97c8b921a70f4d548243", size = 449879, upload-time = "2026-07-22T15:22:45.168Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/ab/da77f7816b17581d3ac539b4fed0aeb956bbc82d3452a9f53b7abfa0b9e8/genblaze_core-0.3.8.tar.gz", hash = "sha256:3df923eb290f125592a33a974296880c9ae21416f068b20dd8595b1bb76431e5", size = 464168, upload-time = "2026-07-28T20:50:10.301Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/66/d1/1ec1b961934f6d3c18fc415553a250e0a8a7d68d74450b8787b36a2e9917/genblaze_core-0.3.7-py3-none-any.whl", hash = "sha256:aac54f478384899512a07091dfba650b10372de8b72f3eea2259f60aad1f6359", size = 290004, upload-time = "2026-07-22T15:22:43.623Z" },
+    { url = "https://files.pythonhosted.org/packages/71/12/b29d2dd0e85971555a6b89aaa34dba4c1add273cd473b9d6087d13e96752/genblaze_core-0.3.8-py3-none-any.whl", hash = "sha256:2903957147dfd9208381e691ba1982706057d5942a25ca560fa43d2b7382e299", size = 299072, upload-time = "2026-07-28T20:50:08.656Z" },
 ]
 
 [[package]]
 name = "genblaze-gmicloud"
-version = "0.3.4"
+version = "0.3.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "genblaze-core" },
     { name = "httpx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/f8/61867e7a66ea091f4da89c59d766034fa60e714b76dec4f4245ac8acccd2/genblaze_gmicloud-0.3.4.tar.gz", hash = "sha256:785ff9d4e952d1e156e550bda85c915531b98dad1c204a6fe49250dbca1f7f0f", size = 40932, upload-time = "2026-07-22T15:23:17.213Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b7/77/2d48ce439ca150b1b8539a55d537455299a67cad86d66da57298657f1097/genblaze_gmicloud-0.3.5.tar.gz", hash = "sha256:2fd4e0e956fa3d84698685e4deb9f73e3795a16534e0b0be64a67a9ea78e6c3c", size = 46868, upload-time = "2026-07-28T20:51:07.234Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e6/29/2c40b015c8d6e66886749354c397738211dc9d26cc0acf33925d86789203/genblaze_gmicloud-0.3.4-py3-none-any.whl", hash = "sha256:ad7b3c485e28dc0579a0b733a67604051353cffd9b5db7c1c5be5f9169e34466", size = 33516, upload-time = "2026-07-22T15:23:16.09Z" },
+    { url = "https://files.pythonhosted.org/packages/91/8c/e302008035caea9a5174e9b20617b865295349735a4c869df45b1e96139c/genblaze_gmicloud-0.3.5-py3-none-any.whl", hash = "sha256:fff0684dae3b7a2f0bab4c9ebd881a158cf5c703fa9a2464c5c6f47e27c3936e", size = 37011, upload-time = "2026-07-28T20:51:06.053Z" },
 ]
 
 [[package]]
 name = "genblaze-openai"
-version = "0.3.3"
+version = "0.3.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "genblaze-core" },
     { name = "openai" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/52/4abe69d7fb6b38fd99e00729b9d12877333306f6c7eedd27fcb2a7ccd507/genblaze_openai-0.3.3.tar.gz", hash = "sha256:5a039a609e2a2088d15223f595c446e1e7bddbc3e9f289aacdcdc26fdf338bba", size = 30609, upload-time = "2026-07-22T15:23:35.49Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/22/d52a2c4fced26f7c8d7125c1304a0defbc1b432a90bb969cfd2d988915e7/genblaze_openai-0.3.4.tar.gz", hash = "sha256:58271dbbe6eec60611a75c09894be481a23e68024a9d5e1954e7e38fe855b84c", size = 34517, upload-time = "2026-07-28T20:50:47.933Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b1/3b/036cf612ff9abba422b9508f7b47c2393dbd5b9b7f0a4da5f60712d00b01/genblaze_openai-0.3.3-py3-none-any.whl", hash = "sha256:c72d09aafdf354d9512317fc1eafc4d81f454f747627253aa7099dc1eeedc348", size = 24709, upload-time = "2026-07-22T15:23:34.36Z" },
+    { url = "https://files.pythonhosted.org/packages/f4/fe/9a73b450aff92da4c21243109a20bd908a4ba44f3ebecc1fd90cc2c43b26/genblaze_openai-0.3.4-py3-none-any.whl", hash = "sha256:b4776d4e3c8d567aa7d7e71b1cb330539dccc4680a24e5b6f0b9d8f0cd113e56", size = 25404, upload-time = "2026-07-28T20:50:46.778Z" },
 ]
 
 [[package]]
@@ -2769,9 +2769,9 @@ genblaze = [
 
 [package.metadata]
 requires-dist = [
-    { name = "genblaze", marker = "extra == 'genblaze'", specifier = ">=0.4.4" },
-    { name = "genblaze-gmicloud", marker = "extra == 'genblaze'", specifier = ">=0.3.4" },
-    { name = "genblaze-openai", marker = "extra == 'genblaze'", specifier = ">=0.3.3" },
+    { name = "genblaze", marker = "extra == 'genblaze'", specifier = ">=0.4.5" },
+    { name = "genblaze-gmicloud", marker = "extra == 'genblaze'", specifier = ">=0.3.5" },
+    { name = "genblaze-openai", marker = "extra == 'genblaze'", specifier = ">=0.3.4" },
     { name = "httpx", marker = "extra == 'genblaze'", specifier = ">=0.27" },
     { name = "pillow", specifier = ">=10.0" },
     { name = "rooted-provenance", editable = "packages/provenance" },
